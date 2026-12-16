@@ -1,0 +1,172 @@
+{
+ "note": "Credits for the photographs in this folder: photos.mjs credits prints the footer block for the ones the pages use.",
+ "photos": [
+  {
+   "file": "photo-hero-1920.webp",
+   "files": [
+    "photo-hero-640.webp",
+    "photo-hero-960.webp",
+    "photo-hero-1280.webp",
+    "photo-hero-1920.webp",
+    "photo-hero-780x975.webp"
+   ],
+   "id": "hero",
+   "alt": "A painter in white overalls on a ladder rolling blue paint along the top of a grey wall",
+   "by": "Lukeroberts",
+   "licence": "CC BY-SA 2.5",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+   "page": "https://commons.wikimedia.org/wiki/File:Modern-Trade-Painter.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-roller-1280.webp",
+   "files": [
+    "photo-roller-640.webp",
+    "photo-roller-960.webp",
+    "photo-roller-1280.webp"
+   ],
+   "id": "roller",
+   "alt": "A paint roller loaded with pale grey paint against a freshly rolled wall",
+   "by": "Anup Neupane",
+   "licence": "CC0",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://wordpress.org/photos/photo/8756a21a02/",
+   "source": "WordPress Photo Directory"
+  },
+  {
+   "file": "photo-village-1280.webp",
+   "files": [
+    "photo-village-640.webp",
+    "photo-village-960.webp",
+    "photo-village-1280.webp"
+   ],
+   "id": "village",
+   "alt": "Painters on ladders painting the white and terracotta front of a house on a sunny street",
+   "by": "Judesba",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Homes_pintant_una_casa_(Puigcerd%C3%A0).jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-stripes-960.webp",
+   "files": [
+    "photo-stripes-480.webp",
+    "photo-stripes-640.webp",
+    "photo-stripes-960.webp"
+   ],
+   "id": "stripes",
+   "alt": "A painter in blue overalls rolling yellow and cream stripes onto an interior wall",
+   "by": "Michal Jarmoluk",
+   "licence": "CC0",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://stocksnap.io/photo/guy-man-Q67DPDQSC1",
+   "source": "StockSnap"
+  },
+  {
+   "file": "photo-window-1280.webp",
+   "files": [
+    "photo-window-640.webp",
+    "photo-window-960.webp",
+    "photo-window-1280.webp"
+   ],
+   "id": "window",
+   "alt": "A painter on a ladder brushing grey paint around a white-trimmed window on wood siding",
+   "by": "Bart Everson",
+   "licence": "CC BY 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Painting_around_the_window_-_Mid-City_New_Orleans,_April_2020.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-interior-960.webp",
+   "files": [
+    "photo-interior-480.webp",
+    "photo-interior-640.webp",
+    "photo-interior-960.webp"
+   ],
+   "id": "interior",
+   "alt": "A white room with two open panel doors and a pale wood floor",
+   "by": "Philipp Berndt",
+   "licence": "CC0",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://stocksnap.io/photo/interior-indoor-Q0EGF4XNXG",
+   "source": "StockSnap"
+  },
+  {
+   "file": "photo-house-960.webp",
+   "files": [
+    "photo-house-640.webp",
+    "photo-house-960.webp"
+   ],
+   "id": "house",
+   "alt": "A yellow craftsman-style house with a covered porch and stone steps under a blue sky",
+   "by": "Rawpixel",
+   "licence": "CC0",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://www.rawpixel.com/image/6023013/photo-image-public-domain-house-free",
+   "source": "Rawpixel"
+  },
+  {
+   "file": "photo-brush-960.webp",
+   "files": [
+    "photo-brush-480.webp",
+    "photo-brush-640.webp",
+    "photo-brush-960.webp"
+   ],
+   "id": "brush",
+   "alt": "A wide paintbrush lying flat on a pale grey surface",
+   "by": "Birch Landing Home",
+   "licence": "CC0",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://stocksnap.io/photo/paint-brush-SWYKOWL4WP",
+   "source": "StockSnap"
+  },
+  {
+   "file": "photo-tray-1280.webp",
+   "files": [
+    "photo-tray-640.webp",
+    "photo-tray-960.webp",
+    "photo-tray-1280.webp"
+   ],
+   "id": "tray",
+   "alt": "A yellow paint tray and roller on a canvas drop cloth beside a golden yellow wall",
+   "by": "James Lee",
+   "licence": "CC BY 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Finish_Line_(4477301427).jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-cans-960.webp",
+   "files": [
+    "photo-cans-480.webp",
+    "photo-cans-640.webp",
+    "photo-cans-960.webp"
+   ],
+   "id": "cans",
+   "alt": "Four open paint cans in pink, teal, yellow and brown on a dark surface",
+   "by": "Sarah Pflug",
+   "licence": "CC0",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://stocksnap.io/photo/paint-can-QLGZGI5CHV",
+   "source": "StockSnap"
+  },
+  {
+   "file": "photo-close-1920.webp",
+   "files": [
+    "photo-close-640.webp",
+    "photo-close-960.webp",
+    "photo-close-1280.webp",
+    "photo-close-1920.webp"
+   ],
+   "id": "close",
+   "alt": "A white row house with grey-blue trim and a curved stone staircase under a cloudy sky",
+   "by": "Paul Sableman",
+   "licence": "CC BY 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Freshly_Painted_House_(9431849624).jpg",
+   "source": "Wikimedia Commons"
+  }
+ ]
+}
