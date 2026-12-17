@@ -10,11 +10,12 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="Chappy's Painting: house painters in South Jersey">
 <meta property="og:description" content="Interior and exterior house painting in Gloucester and Atlantic counties, New Jersey. Free estimates by form or phone.">
-<meta property="og:image" content="share.jpg">
+<meta property="og:url" content="https://salvatorep888.github.io/chappy/">
+<meta property="og:image" content="https://salvatorep888.github.io/chappy/share.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="assets/client/favicon.svg" type="image/svg+xml">
 <meta name="theme-color" content="#f7f4ee">
-<!-- <link rel="canonical" href="https://www.chappyspainting.example/"> -->
+<link rel="canonical" href="https://salvatorep888.github.io/chappy/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Vollkorn:wght@400..700&family=Work+Sans:wght@400..600&display=swap" rel="stylesheet">
@@ -37,51 +38,50 @@
   --display-tracking-xl: -0.02em;
   --ly-scale: 1.04;
 }
-/* the client's own lockup (the kit sizes a logo mark at 24px; this hand-drawn lockup needs its height) */
-.nav__logo img { height: 40px; width: auto; }
-@media (max-width: 639px) { .nav__logo img { height: 30px; } .nav__bar { gap: var(--s-3); } .nav:not(.is-open) .nav__actions .btn { padding-inline: var(--s-2); font-size: var(--t-label); gap: var(--s-1); } }
+/* the client's own logo: the full house mark and name, uncropped at every size */
+.nav__logo img { height: 52px; width: auto; }
+@media (max-width: 1023px) { .nav__logo img { height: 46px; } }
+@media (max-width: 639px) { .nav__logo img { height: 40px; } .nav__logo { padding-block: 4px; } .nav__bar { gap: var(--s-3); } .nav:not(.is-open) .nav__actions .btn { padding-inline: var(--s-2); font-size: var(--t-label); gap: var(--s-1); } }
 @media (max-width: 359px) { .nav:not(.is-open) .nav__actions { display: none; } .nav:not(.is-open) .nav__toggle { margin-left: auto; } }
 /* picture-develops: the services photograph, on the split's right column */
 .develop { margin: 0; border-radius: var(--r-lg); overflow: hidden; height: min(690px, var(--ly-fit)); }
 .develop > img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 42%; }
-@media (max-width: 1023px) { .develop { height: auto; aspect-ratio: 4 / 3; margin-top: var(--s-7); } }
-@media (min-width: 640px) and (max-width: 1023px) { .develop { aspect-ratio: 3 / 2; } }
-@media (max-width: 639px) { .develop { aspect-ratio: 16 / 9; margin-top: var(--s-6); } }
-/* gallery: two rows of tall photographs on desktop (two screens), 2-up on a tablet (one screen), 4:5 on a phone */
-#work .frame--photo { --ratio: 105%; }
-.work-more { margin-top: var(--s-5); }
-@media (min-width: 1024px) { #work { --h: 2; } }
-@media (min-width: 640px) and (max-width: 1023px) {
-  #work .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  #work .grid > * { grid-column: auto; }
-  #work .frame--photo { --ratio: 92%; }
+@media (max-width: 1023px) { .develop { height: auto; aspect-ratio: 16 / 9; margin-top: var(--s-6); } }
+@media (min-width: 640px) and (max-width: 1023px) { .develop { aspect-ratio: 2 / 1; } }
+@media (max-width: 639px) { .develop { aspect-ratio: 16 / 9; margin-top: var(--s-5); } }
+/* services and towns share one screen: the towns sit under the two service rows */
+.services-area { margin-top: var(--s-5); }
+.services-area h3 { font: 500 var(--t-lead)/1.3 var(--font-text); letter-spacing: 0; margin-bottom: var(--s-2); }
+.services-area p { max-width: 48ch; }
+@media (max-width: 639px) { .services-area { margin-top: var(--s-4); } .services-area p { line-height: 1.45; } }
+/* gallery: four real job photos, one strip of two pairs on desktop and a 2x2 on smaller screens */
+#work .work-grid, #work .work-half { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--gutter); }
+#work .work-half { min-width: 0; }
+#work .work-grid > *, #work .work-half > * { min-width: 0; }
+#work .frame--photo { --ratio: 140%; }
+@media (min-width: 1024px) and (max-width: 1279px) {
+  #work .work-grid { grid-template-columns: minmax(0, 1fr); row-gap: var(--card-gap); }
+  #work .frame--photo { --ratio: 65%; }
+}
+@media (max-width: 1023px) {
+  #work .work-grid { grid-template-columns: minmax(0, 1fr); row-gap: var(--card-gap); }
+  #work .frame--photo { --ratio: 82%; }
 }
 @media (max-width: 639px) {
-  #work { --hm: 2; }
-  #work .frame--photo { --ratio: 80%; }
-}
-/* areas photograph: stacked under the towns with the split gap; 3:2 on a tablet, 16:9 on a phone */
-#area .frame--photo { --ratio: 75%; }
-@media (max-width: 1023px) { #area .frame--photo { margin-top: var(--s-7); } }
-@media (min-width: 640px) and (max-width: 1023px) { #area .frame--photo { --ratio: 66.7%; } }
-@media (max-width: 639px) { #area .frame--photo { --ratio: 56.25%; } }
-/* pinned-chapters at rest: 16:9 rows on a tablet (one screen), two full screens with taller 4:3 steps on a phone */
-@media (min-width: 640px) and (max-width: 1023px) { #process:not(.is-live) .mo-pc__visual > img { aspect-ratio: 17 / 9; } }
-@media (max-width: 639px) {
-  main > section#process[data-moment="pinned-chapters"]:not(.is-live) { height: calc(2 * 100svh); height: calc(2 * 100lvh); }
-  #process:not(.is-live) .mo-pc__steps { gap: var(--s-6); }
-  #process:not(.is-live) .mo-pc__visual { margin-top: var(--s-5); }
-  #process:not(.is-live) .mo-pc__visual > img { aspect-ratio: 4 / 3; max-height: none; }
+  #work .frame--photo { --ratio: 150%; }
 }
 /* estimate: form on the surface card, 48px inside; tablet keeps the 5/6 split with one field a row; phone is two screens */
 .form-panel { padding: 48px; }
-/* the client's lockup at the head of the estimate form card; on a phone the full hand-drawn logo heads the open form */
-.form-logo { height: 44px; width: auto; margin-bottom: var(--s-5); }
+/* the client's full lockup at the head of the estimate form card; on a phone the full logo heads the open form */
+.form-logo { height: 56px; width: auto; margin-bottom: var(--s-5); }
 .form-logo-full { display: none; }
 @media (max-width: 639px) {
   .form-logo { display: none; }
-  .form-logo-full { display: block; width: 100%; max-width: 342px; height: auto; margin-bottom: var(--s-5); }
-  #estimate .form { gap: 20px; }
+  .form-logo-full { display: block; width: 100%; height: auto; margin-bottom: var(--s-5); }
+  #estimate .wrap.grid { row-gap: 28px; }
+  #estimate .form { gap: 30px; }
+  #estimate .field { gap: 10px; }
+  #estimate .field :is(input, select) { height: 50px; }
 }
 @media (min-width: 640px) and (max-width: 1023px) {
   #estimate .grid { grid-template-columns: repeat(12, minmax(0, 1fr)); }
@@ -89,23 +89,24 @@
   #estimate .grid > :last-child { grid-column: 7 / span 6; }
   #estimate .form { grid-template-columns: minmax(0, 1fr); gap: 12px; }
   #estimate .form-panel { padding: 24px; }
-  #estimate .form-logo { height: 36px; margin-bottom: var(--s-4); }
+  #estimate .form-logo { height: 42px; margin-bottom: var(--s-4); }
 }
 @media (max-width: 639px) { #estimate { --hm: 2; } #estimate .form-panel { padding: 0; border: 0; background: none; } }
-/* questions on a phone: tighter rows and the sixth answer waits for the wider screens, so the five open answers sit on one screen */
-@media (max-width: 639px) { #questions .faq > .faq__item { padding: 10px 0; } #questions .faq__item--wide { display: none; } }
-/* dark footer: the client's navy and gold, with its lockup on a paper plate so the navy ink stays legible */
+/* dark footer: the client's navy and gold, with its full lockup on a paper plate so the navy ink stays legible */
 .footer--dark .footer__logo { display: inline-flex; width: fit-content; padding: 10px 14px; border-radius: var(--r-md); background: var(--p-bg); }
-.footer--dark .footer__logo img { height: 44px; width: auto; }
-@media (max-width: 639px) { .footer--dark .footer__logo img { height: 36px; } }
+.footer--dark .footer__logo img { height: 48px; width: auto; }
+@media (max-width: 639px) { .footer--dark .footer__logo img { height: 38px; } }
+@media (min-width: 640px) and (max-width: 1023px) { .footer .footer__col { grid-column: auto / span 4; } }
 </style>
 <script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
 <script>document.documentElement.classList.add('mo-js');setTimeout(()=>document.documentElement.classList.add('mo-safe'),2500)</script>
 <link rel="modulepreload" href="assets/moments/moments.js">
 <link rel="modulepreload" href="assets/moments/lib.js">
-<link rel="modulepreload" href="assets/moments/pinned-chapters/moment.js">
 <link rel="modulepreload" href="assets/moments/picture-develops/moment.js">
 <script src="assets/backgrounds/backgrounds.js"></script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"HousePainter","name":"Chappy's Painting","url":"https://salvatorep888.github.io/chappy/","image":"https://salvatorep888.github.io/chappy/share.jpg","telephone":"+1-856-625-7720","description":"Interior and exterior house painting for homeowners in Gloucester and Atlantic counties, New Jersey.","areaServed":[{"@type":"AdministrativeArea","name":"Gloucester County, New Jersey"},{"@type":"AdministrativeArea","name":"Atlantic County, New Jersey"}],"serviceType":["Interior house painting","Exterior house painting"]}
+</script>
 </head>
 <body>
 <!-- type: service (site-kind other), a local house-painting company for homeowners in Gloucester and Atlantic counties, NJ
@@ -113,16 +114,14 @@
            rhythm space; buttons arrow; logo: client's own
      palette: client's own from the logo, through start.mjs brand: warm paper #f7f4ee, navy #253a60 ink, gold #f1ad13 accent
      type: Vollkorn / Work Sans (start.mjs brand --type vollkorn)
-     moments: picture-develops (services photograph), pinned-chapters (process steps) -->
+     moments: picture-develops (services photograph) -->
 <header class="nav nav--split">
   <div class="wrap nav__bar">
     <a class="skip-link" href="#top">Skip to content</a>
-    <a class="nav__logo" href="#top"><img src="assets/client/chappys-painting-logo-nav.svg" alt="Chappy's Painting" width="185" height="65"></a>
+    <a class="nav__logo" href="#top"><img src="assets/client/chappys-painting-logo-nav.svg" alt="Chappy's Painting" width="800" height="535"></a>
     <nav class="nav__links" aria-label="Main">
-      <div class="nav__item"><a class="nav__link" href="#services">Services</a></div>
       <div class="nav__item"><a class="nav__link" href="#work">Gallery</a></div>
-      <div class="nav__item"><a class="nav__link" href="#process">Process</a></div>
-      <div class="nav__item"><a class="nav__link" href="#questions">Questions</a></div>
+      <div class="nav__item"><a class="nav__link" href="#services">Services</a></div>
     </nav>
     <div class="nav__actions">
       <a class="btn btn--primary" href="#estimate">Request a free estimate</a>
@@ -149,132 +148,51 @@
     </div></div>
   </section>
 
+  <section class="section" id="work" aria-labelledby="work-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="work-h">House painting gallery</h2>
+        <p>Interior painting for South Jersey homes: staircases, a kitchen and a bedroom.</p>
+      </div>
+      <div class="work-grid">
+        <div class="work-half">
+          <figure class="frame frame--photo">
+            <img class="frame__img" src="assets/img/photo-stairs-dark-1176.webp" srcset="assets/img/photo-stairs-dark-480.webp 480w, assets/img/photo-stairs-dark-640.webp 640w, assets/img/photo-stairs-dark-960.webp 960w, assets/img/photo-stairs-dark-1176.webp 1176w" sizes="(max-width: 639px) 170px, (max-width: 1023px) 372px, (max-width: 1279px) 420px, 302px" width="1176" height="1568" alt="A staircase with dark stained handrails, white balusters and wood treads against warm cream walls" loading="lazy" decoding="async" data-source="client" data-subject="painted staircase" style="--pos: 50% 45%">
+          </figure>
+          <figure class="frame frame--photo">
+            <img class="frame__img" src="assets/img/photo-kitchen-1176.webp" srcset="assets/img/photo-kitchen-480.webp 480w, assets/img/photo-kitchen-640.webp 640w, assets/img/photo-kitchen-960.webp 960w, assets/img/photo-kitchen-1176.webp 1176w" sizes="(max-width: 639px) 170px, (max-width: 1023px) 372px, (max-width: 1279px) 420px, 302px" width="1176" height="1568" alt="A kitchen with white cabinets, gold handles, a navy island and white countertops" loading="lazy" decoding="async" data-source="client" data-subject="painted kitchen" style="--pos: 50% 58%">
+          </figure>
+        </div>
+        <div class="work-half">
+          <figure class="frame frame--photo">
+            <img class="frame__img" src="assets/img/photo-stairs-black-1176.webp" srcset="assets/img/photo-stairs-black-480.webp 480w, assets/img/photo-stairs-black-640.webp 640w, assets/img/photo-stairs-black-960.webp 960w, assets/img/photo-stairs-black-1176.webp 1176w" sizes="(max-width: 639px) 170px, (max-width: 1023px) 372px, (max-width: 1279px) 420px, 302px" width="1176" height="1568" alt="A curved staircase with black handrails and white balusters above carpeted steps" loading="lazy" decoding="async" data-source="client" data-subject="painted staircase" style="--pos: 50% 42%">
+          </figure>
+          <figure class="frame frame--photo">
+            <img class="frame__img" src="assets/img/photo-bedroom-1176.webp" srcset="assets/img/photo-bedroom-480.webp 480w, assets/img/photo-bedroom-640.webp 640w, assets/img/photo-bedroom-960.webp 960w, assets/img/photo-bedroom-1176.webp 1176w" sizes="(max-width: 639px) 170px, (max-width: 1023px) 372px, (max-width: 1279px) 420px, 302px" width="1176" height="1568" alt="A bedroom with blue-grey painted walls and ceiling, white trim and a sunlit window" loading="lazy" decoding="async" data-source="client" data-subject="painted bedroom" style="--pos: 50% 50%">
+          </figure>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <section class="section" id="services" aria-labelledby="services-h">
     <div class="wrap grid grid--top">
       <div class="span-5">
         <div class="section-head">
           <h2 id="services-h">Interior and exterior painting services</h2>
-          <p>From one room to the whole outside, every job starts with a free estimate.</p>
         </div>
         <ul class="rows">
           <li><span class="rows__name">Interior painting</span><span class="rows__value">Free estimate</span><p>Walls, ceilings, trim and doors.</p></li>
           <li><span class="rows__name">Exterior painting</span><span class="rows__value">Free estimate</span><p>Siding, trim, doors and porches.</p></li>
         </ul>
+        <div class="services-area">
+          <h3>Painting in Gloucester and Atlantic counties</h3>
+          <p>Glassboro, Mullica Hill, Pitman, Swedesboro, Deptford, Sewell, Hammonton, Mays Landing, Egg Harbor Township and Galloway.</p>
+        </div>
       </div>
       <figure class="develop span-6 start-7" data-moment="picture-develops">
         <img src="assets/img/photo-stairs-primed-1176.webp" srcset="assets/img/photo-stairs-primed-480.webp 480w, assets/img/photo-stairs-primed-640.webp 640w, assets/img/photo-stairs-primed-960.webp 960w, assets/img/photo-stairs-primed-1176.webp 1176w" sizes="(max-width: 639px) 380px, (max-width: 1023px) calc(100vw - 96px), 980px" width="1176" height="1568" alt="A staircase primed white, with its rails and steps masked in protective plastic before the top coats" loading="lazy" decoding="async" data-source="client" data-subject="staircase primed for painting">
       </figure>
-    </div>
-  </section>
-
-  <section class="section" id="work" aria-labelledby="work-h">
-    <div class="wrap">
-      <div class="section-head">
-        <h2 id="work-h">House painting gallery</h2>
-        <p>Interior painting for South Jersey homes: staircases, a kitchen, a basement and a bedroom.</p>
-      </div>
-      <div class="grid">
-        <figure class="frame frame--photo span-6">
-          <img class="frame__img" src="assets/img/photo-stairs-dark-1176.webp" srcset="assets/img/photo-stairs-dark-480.webp 480w, assets/img/photo-stairs-dark-640.webp 640w, assets/img/photo-stairs-dark-960.webp 960w, assets/img/photo-stairs-dark-1176.webp 1176w" sizes="(max-width: 639px) 380px, (max-width: 1023px) calc(100vw - 96px), 980px" width="1176" height="1568" alt="A staircase with dark stained handrails, white balusters and wood treads against warm cream walls" loading="lazy" decoding="async" data-source="client" data-subject="painted staircase" style="--pos: 50% 45%">
-        </figure>
-        <figure class="frame frame--photo span-6">
-          <img class="frame__img" src="assets/img/photo-kitchen-1176.webp" srcset="assets/img/photo-kitchen-480.webp 480w, assets/img/photo-kitchen-640.webp 640w, assets/img/photo-kitchen-960.webp 960w, assets/img/photo-kitchen-1176.webp 1176w" sizes="(max-width: 639px) 380px, (max-width: 1023px) calc(100vw - 96px), 980px" width="1176" height="1568" alt="A kitchen with white cabinets, gold handles, a navy island and white countertops" loading="lazy" decoding="async" data-source="client" data-subject="painted kitchen" style="--pos: 50% 58%">
-        </figure>
-      </div>
-      <div class="grid" style="margin-top: var(--card-gap)">
-        <figure class="frame frame--photo span-6">
-          <img class="frame__img" src="assets/img/photo-stairs-black-1176.webp" srcset="assets/img/photo-stairs-black-480.webp 480w, assets/img/photo-stairs-black-640.webp 640w, assets/img/photo-stairs-black-960.webp 960w, assets/img/photo-stairs-black-1176.webp 1176w" sizes="(max-width: 639px) 380px, (max-width: 1023px) calc(100vw - 96px), 980px" width="1176" height="1568" alt="A curved staircase with black handrails and white balusters above carpeted steps" loading="lazy" decoding="async" data-source="client" data-subject="painted staircase" style="--pos: 50% 42%">
-        </figure>
-        <figure class="frame frame--photo span-6">
-          <img class="frame__img" src="assets/img/photo-bedroom-1176.webp" srcset="assets/img/photo-bedroom-480.webp 480w, assets/img/photo-bedroom-640.webp 640w, assets/img/photo-bedroom-960.webp 960w, assets/img/photo-bedroom-1176.webp 1176w" sizes="(max-width: 639px) 380px, (max-width: 1023px) calc(100vw - 96px), 980px" width="1176" height="1568" alt="A bedroom with blue-grey painted walls and ceiling, white trim and a sunlit window" loading="lazy" decoding="async" data-source="client" data-subject="painted bedroom" style="--pos: 50% 50%">
-        </figure>
-      </div>
-      <p class="work-more"><a class="link" href="#process">How a job runs</a></p>
-    </div>
-  </section>
-
-  <section class="section" id="area" aria-labelledby="area-h">
-    <div class="wrap">
-      <div class="section-head">
-        <h2 id="area-h">Painting in Gloucester and Atlantic counties</h2>
-        <p>Chappy's Painting works with homeowners across both counties in South Jersey.</p>
-      </div>
-      <div class="grid grid--top">
-        <div class="span-5">
-          <p class="t-label muted">Towns we paint</p>
-          <p class="area-towns" style="margin-top: var(--s-3)">Glassboro, Mullica Hill, Pitman, Swedesboro, Deptford, Sewell, Hammonton, Mays Landing, Egg Harbor Township and Galloway.</p>
-          <p class="area-note">Not sure whether your town is covered? Call and ask.</p>
-        </div>
-        <figure class="frame frame--photo span-6 start-7">
-          <img class="frame__img" src="assets/img/photo-house-960.webp" srcset="assets/img/photo-house-480.webp 480w, assets/img/photo-house-640.webp 640w, assets/img/photo-house-960.webp 960w" sizes="(max-width: 639px) 380px, (max-width: 1023px) calc(100vw - 96px), 980px" width="960" height="641" alt="A yellow craftsman-style house with a covered porch and stone steps under a blue sky" loading="lazy" decoding="async" data-source="stand-in" data-subject="painted house exterior" style="--pos: 50% 55%">
-        </figure>
-      </div>
-    </div>
-  </section>
-
-  <section class="section" id="process" style="--h: 2" data-moment="pinned-chapters" aria-labelledby="process-h">
-    <div class="wrap mo-pc__grid">
-      <div class="mo-pc__text">
-        <h2 id="process-h">The house painting process</h2>
-        <p class="t-lead">Three steps from the first call to the first coat.</p>
-        <ol class="mo-pc__steps">
-          <li class="mo-pc__step">
-            <h3>Tell us what needs painting</h3>
-            <p>Call or send the form with the rooms or the outside you want painted.</p>
-            <figure class="mo-pc__visual"><img src="assets/img/photo-stairs-prep-1176.webp" srcset="assets/img/photo-stairs-prep-480.webp 480w, assets/img/photo-stairs-prep-640.webp 640w, assets/img/photo-stairs-prep-960.webp 960w, assets/img/photo-stairs-prep-1176.webp 1176w" sizes="(max-width: 639px) 380px, (max-width: 1023px) calc(100vw - 96px), 720px" width="1176" height="1568" alt="A staircase protected with plastic sheeting and masked rails during prep" loading="lazy" decoding="async" data-source="client" data-subject="staircase prep" style="object-position: 50% 45%"></figure>
-          </li>
-          <li class="mo-pc__step">
-            <h3>Get a free painting estimate</h3>
-            <p>Chappy's Painting looks at the work, talks through what it needs and gives you a price before any work begins.</p>
-            <figure class="mo-pc__visual"><img src="assets/img/photo-basement-1176.webp" srcset="assets/img/photo-basement-480.webp 480w, assets/img/photo-basement-640.webp 640w, assets/img/photo-basement-960.webp 960w, assets/img/photo-basement-1176.webp 1176w" sizes="(max-width: 639px) 380px, (max-width: 1023px) calc(100vw - 96px), 720px" width="1176" height="1568" alt="A finished basement room with grey walls, white trim and grey plank flooring" loading="lazy" decoding="async" data-source="client" data-subject="painted basement" style="object-position: 50% 62%"></figure>
-          </li>
-          <li class="mo-pc__step">
-            <h3>Choose painting colors and a date</h3>
-            <p>Pick the colors for each room or for the outside, then agree a start date for the work.</p>
-            <figure class="mo-pc__visual"><img src="assets/img/photo-stairs-risers-1176.webp" srcset="assets/img/photo-stairs-risers-480.webp 480w, assets/img/photo-stairs-risers-640.webp 640w, assets/img/photo-stairs-risers-960.webp 960w, assets/img/photo-stairs-risers-1176.webp 1176w" sizes="(max-width: 639px) 380px, (max-width: 1023px) calc(100vw - 96px), 720px" width="1176" height="1568" alt="A stairwell with deep green walls, white risers and dark treads" loading="lazy" decoding="async" data-source="client" data-subject="painted stair risers" style="object-position: 50% 48%"></figure>
-          </li>
-        </ol>
-      </div>
-      <div class="mo-pc__visuals frame"></div>
-    </div>
-  </section>
-
-  <section class="section" id="questions" aria-labelledby="questions-h">
-    <div class="wrap grid grid--top">
-      <div class="span-5">
-        <div class="section-head">
-          <h2 id="questions-h">Questions</h2>
-          <p>A few things homeowners ask before the first coat.</p>
-        </div>
-      </div>
-      <div class="span-6 start-7">
-        <div class="faq">
-          <div class="faq__item">
-            <h3>Where does Chappy's Painting work?</h3>
-            <p>Gloucester and Atlantic counties in New Jersey. Not sure about your town? Call and ask.</p>
-          </div>
-          <div class="faq__item">
-            <h3>How much does house painting cost?</h3>
-            <p>It depends on the job, the surfaces and the preparation. The estimate is free.</p>
-          </div>
-          <div class="faq__item">
-            <h3>Is the painting estimate free?</h3>
-            <p>Yes. It costs nothing, and you decide whether to book once you have the price.</p>
-          </div>
-          <div class="faq__item">
-            <h3>What does Chappy's Painting paint?</h3>
-            <p>Inside: walls, ceilings, trim and doors. Outside: siding, trim, doors and porches.</p>
-          </div>
-          <div class="faq__item">
-            <h3>How do I book house painting?</h3>
-            <p>Send the form or call. Chappy's Painting will set up a time to look at the job.</p>
-          </div>
-          <div class="faq__item faq__item--wide">
-            <h3>What should I send with my painting request?</h3>
-            <p>Your name, phone, email and town, plus what needs painting: interior, exterior or both. Add any details that help, like the number of rooms.</p>
-          </div>
-        </div>
-      </div>
     </div>
   </section>
 
@@ -290,7 +208,7 @@
 
       </div>
       <div class="span-6 start-7 card form-panel">
-          <img class="form-logo" src="assets/client/chappys-painting-logo-nav.svg" alt="Chappy's Painting" width="185" height="65" loading="lazy" decoding="async">
+          <img class="form-logo" src="assets/client/chappys-painting-logo-nav.svg" alt="Chappy's Painting" width="800" height="535" loading="lazy" decoding="async">
           <img class="form-logo-full" src="assets/client/chappys-painting-logo.svg" alt="Chappy's Painting" width="320" height="214" loading="lazy" decoding="async">
           <form class="form" action="mailto:estimates@chappyspainting.example" method="post" enctype="text/plain" data-endpoint="" data-sent="Your estimate request is in. Chappy's Painting will be in touch to set up a time." novalidate>
             <div class="field"><label for="f-name">Name</label>
@@ -338,19 +256,18 @@
     </div>
     <div class="closing__links">
       <div class="grid">
-        <div class="span-4 stack-4">
-          <a class="footer__logo" href="#top"><img src="assets/client/chappys-painting-logo-nav.svg" alt="Chappy's Painting" width="185" height="65" loading="lazy" decoding="async"></a>
+        <div class="span-6 stack-4">
+          <a class="footer__logo" href="#top"><img src="assets/client/chappys-painting-logo-nav.svg" alt="Chappy's Painting" width="800" height="535" loading="lazy" decoding="async"></a>
           <p class="footer__lede">House painting across South Jersey.</p>
         </div>
-        <div class="span-2 footer__col"><h3>Services</h3><ul><li><a href="#services">Interior and exterior painting</a></li></ul></div>
         <div class="span-2 footer__col"><h3>Gallery</h3><ul><li><a href="#work">House painting gallery</a></li></ul></div>
-        <div class="span-2 footer__col"><h3>Process</h3><ul><li><a href="#process">How a job runs</a></li></ul></div>
-        <div class="span-2 footer__col"><h3>Questions</h3><ul><li><a href="#questions">Common questions</a></li></ul></div>
+        <div class="span-2 footer__col"><h3>Services</h3><ul><li><a href="#services">Interior and exterior painting</a></li></ul></div>
+        <div class="span-2 footer__col"><h3>Estimate</h3><ul><li><a href="#estimate">Request a free estimate</a></li></ul></div>
       </div>
       <div class="footer__legal">
         <span>&copy; 2026 Chappy's Painting &nbsp; <a href="privacy.html">Privacy</a> &nbsp; <a href="terms.html">Terms</a></span>
         <div class="socials"></div>
-        <a class="credits" href="credits.html">Photographs via Rawpixel and Wikimedia Commons</a>
+        <a class="credits" href="credits.html">Photographs via Wikimedia Commons</a>
       </div>
     </div>
   </div>

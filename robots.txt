@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://salvatorep888.github.io/chappy/sitemap.xml
